@@ -48,7 +48,7 @@ author_profile: false
 ## MSc students
 
 <div style="overflow: hidden;">
-    <img src='/images/Annika.png' alt="Annika Bagchi" style="width:150px; height:150px; object-fit:cover; border-radius:50%; float:left; margin-right:30px;">
+    <img src='/images/Annika.jpg' alt="Annika Bagchi" style="width:150px; height:150px; object-fit:cover; border-radius:50%; float:left; margin-right:30px;">
     <div>
         <h3 style="margin-top:0;">Annika Bagchi</h3>
        <p>Spatial analysis on the lung tumor microenvironment . Co-supervised with <a href="https://immunologyamsterdam.org/2021/12/02/febe-van-maldegem">Febe van Maldegem</a>.</p>
