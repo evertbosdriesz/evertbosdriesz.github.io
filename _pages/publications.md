@@ -58,6 +58,13 @@ doi:[10.1074/mcp.RA117.000486](https://doi.org/10.1074/mcp.RA117.000486), 2018.<
 <i class="fas fa-file-pdf"></i> <a href="/assets/pdfs/bosdriesz2015ribosome.pdf"> PDF </a> -
 <a href="https://jjj.bio.vu.nl/models/bosdriesz1/"><i class="fas fa-home"></i> model</a> -->
 
+## Preprints
+
+**T. Stohn**, M. Hancock, **E. Bosdriesz**, and L.F.A. Wessels, "Detecting Local Correlation Patterns in Single-Cell Data with LoCo." *bioRxiv*. doi:[10.64898/2026.12.21.775762](https://doi.org/10.64898/2026.12.21.775762), 2026.<br>
+*Method to detect context-specific correlation patterns between genes or proteins directly within the continuous single-cell space, without partitioning cells into discrete clusters.*<br>
+<i class="fas fa-file-pdf"></i> <a href="/assets/pdfs/stohn2026loco.pdf"> PDF </a> -
+<i class="fab fa-github"></i> <a href="https://github.com/tstohn/LoCo"> Code </a>
+
 ## Peer-reviewed articles
 
 **T. Stohn**, **N.D. van de Brug**, **A. Theodosiadou**, B. Thijssen, K. Jastrzebski, L.F.A. Wessels, and **E. Bosdriesz**, "ESGI: Efficient Splitting of Generic Indices in Single-Cell Sequencing Data." *Briefings in Bioinformatics*, *27*(6): bbag631. doi:[10.1093/bib/bbag631](https://doi.org/10.1093/bib/bbag631), 2026.<br>
